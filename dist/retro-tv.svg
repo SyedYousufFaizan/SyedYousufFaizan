@@ -42,15 +42,15 @@
 
       @keyframes vsync-roll-2 {
         0% { transform: translateY(0); }
-        100% { transform: translateY(502px); }
+        100% { transform: translateY(504px); }
       }
 
       .vsync-bar-1 {
-        animation: vsync-roll-1 9.67s linear -1.74s infinite;
+        animation: vsync-roll-1 8.31s linear -1.39s infinite;
       }
 
       .vsync-bar-2 {
-        animation: vsync-roll-2 12.15s linear -6.04s infinite;
+        animation: vsync-roll-2 17.10s linear -8.94s infinite;
       }
 
       
@@ -468,7 +468,7 @@
 
     <!-- DUAL CRT V-SYNC TRACKING BARS (Layered above stats/text, below glass glare & CRT filters) -->
     <rect class="vsync-bar-1" x="46" y="2" width="526" height="21" fill="rgba(0, 0, 0, 0.15)" pointer-events="none" />
-    <rect class="vsync-bar-2" x="46" y="-46" width="526" height="45" fill="rgba(0, 0, 0, 0.15)" pointer-events="none" />
+    <rect class="vsync-bar-2" x="46" y="-48" width="526" height="46" fill="rgba(0, 0, 0, 0.15)" pointer-events="none" />
 
     <!-- Light Static Grain Filter Overlay -->
     <rect x="46" y="44" width="526" height="412" filter="url(#crt-static)" opacity="0.6" pointer-events="none" />
